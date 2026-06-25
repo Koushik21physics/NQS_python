@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Logs
+slurm-*.out
+*.log
+*.err
+nohup.out
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Numerical outputs / checkpoints
+data/
+output/
+outputs/
+results/
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.mat
